@@ -1,4 +1,30 @@
-# MantraSetu — Saarthi
+<div align="center">
+
+# 🛕 MantraSetu Saarthi
+
+### Boliye, aur website aapki baat samjhegi — voice-guided puja services platform
+
+[![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)]()
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)]()
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)]()
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)]()
+
+**[▶ Live Website](https://saarthi-mantrasetu.vercel.app)** · [![CI](https://github.com/yash2595/Saarthi/actions/workflows/ci.yml/badge.svg)](https://github.com/yash2595/Saarthi/actions/workflows/ci.yml)
+
+</div>
+
+**MantraSetu Saarthi** helps people discover puja services and register pandits — and the whole website can be navigated by speaking **Hindi, Hinglish or English**. Built for users who are more comfortable talking than typing.
+
+## ✨ Highlights
+
+- 🎙️ **Voice navigation** — WebSocket voice pipeline with speech-to-text, an AI orchestrator and streamed spoken replies
+- 🛕 **Puja service discovery** — browse services and approved pandits
+- 📝 **Pandit onboarding** — registration with draft resume, document upload and admin review
+- 🔐 **Real authentication** — bcrypt hashing, signed tokens, expiring email verification
+- 📅 **Booking requests** — validated, owner-scoped booking history
+- ✅ **Honest engineering** — the table below states exactly what works and what still needs configuration; nothing is oversold
+
+---
 
 A React and FastAPI project for discovering puja services, registering pandits, and navigating the website through Hindi, Hinglish and English conversation.
 
